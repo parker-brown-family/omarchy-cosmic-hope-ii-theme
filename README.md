@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Near-black night, a church's lit gold, and winter water.
 
-![A white church with gold domes stands lit above a dark, stormy sea, with a code file, a file list and a system monitor in the theme's navy and gold](preview.png)
+![A white church with gold domes stands lit above a dark, stormy sea, with the palette card and a small system monitor in the theme's navy and gold](preview.png)
 
 ## Install
 
