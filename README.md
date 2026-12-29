@@ -4,6 +4,10 @@ A dark Omarchy theme. Near-black night, a church's lit gold, and winter water.
 
 ![A white church with gold domes stands lit above a dark, stormy sea, with a small Terminal Delight window, the palette card and a system monitor in the theme's navy and gold](preview.png)
 
+![A wave hides the church, then falls away and the church is still there](https://raw.githubusercontent.com/parker-brown-family/omarchy-cosmic-hope-ii-theme/dba81326f9cc3c5cbb598023d073ad44f63f24be/film-1.webp)
+
+The storm opens with this film: a wave hides the church, then falls away.
+
 ## Install
 
 ```
